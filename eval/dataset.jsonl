@@ -1,0 +1,3 @@
+{"id":"q1","question":"When must conflicts of interest be reported?","gold_doc_titles":["policy_code_of_conduct.md"],"gold_contains":["7 days","conflicts of interest"]}
+{"id":"q2","question":"Are passwords length requirements and MFA mandatory?","gold_doc_titles":["policy_security.md"],"gold_contains":["14","MFA"]}
+{"id":"q3","question":"How fast must we honor data deletion requests?","gold_doc_titles":["policy_privacy.md"],"gold_contains":["30 days"]}

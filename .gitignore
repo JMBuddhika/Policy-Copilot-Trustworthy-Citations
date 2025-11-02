@@ -1,0 +1,40 @@
+# Python / build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.build/
+dist/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+
+# Editors/OS
+.idea/
+.vscode/
+.DS_Store
+
+# Caches & downloads
+.cache/
+.hf_cache/
+.huggingface/
+*.lock.db
+
+# Data / indices / model weights you don’t want in git
+data/index/
+*.pt
+*.bin
+*.ckpt
+*.onnx
+
+# Env & local config
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs
+logs/
+*.log

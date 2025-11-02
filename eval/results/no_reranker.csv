@@ -1,0 +1,4 @@
+qid,variant,correct_p1,attr_acc,contrad,latency_ms,cost_usd
+q1,no_reranker,1,0,0,1173.7493999971775,0.0
+q2,no_reranker,1,1,0,1176.177800000005,0.0
+q3,no_reranker,1,0,0,1056.2109000020428,0.0

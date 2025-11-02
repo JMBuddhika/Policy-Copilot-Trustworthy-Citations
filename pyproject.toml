@@ -1,0 +1,25 @@
+[project]
+name = "policy-copilot"
+version = "0.1.0"
+description = "Policy Copilot — Trustworthy Citations (Groq + RRF + Reranker + NLI)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic-settings",
+  "python-dotenv",
+  "groq",
+  "numpy",
+  "faiss-cpu",
+  "rank-bm25",
+  "sentence-transformers",
+  "transformers",
+  "torch",  # use CPU by default; install CUDA wheel manually if needed
+  "scikit-learn",
+  "streamlit",
+  "requests"
+]
+
+[tool.uv]  # uv-compatible, optional
+dev-dependencies = []
